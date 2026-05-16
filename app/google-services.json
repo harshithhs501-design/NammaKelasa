@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "681862629362",
+    "project_id": "nammakelasa-b33a5",
+    "storage_bucket": "nammakelasa-b33a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:681862629362:android:813912fcd2691e0ca50d6b",
+        "android_client_info": {
+          "package_name": "com.example.nammakelasa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAP33GshX0E5Tv3Vrwsx0Hp2E_1E9GXwBs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:681862629362:android:bddfae9ee8455bafa50d6b",
+        "android_client_info": {
+          "package_name": "com.harshith.nammakelasa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAP33GshX0E5Tv3Vrwsx0Hp2E_1E9GXwBs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
